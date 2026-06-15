@@ -1,0 +1,20 @@
+{"question":"近 7 天澳洲锂出口政策有何变化?","expected_sources":["https://example.com/au-critical-minerals"],"expected_answer":"澳洲关键矿产战略强调锂等关键矿产供应链安全、下游加工和出口市场多元化。"}
+{"question":"澳洲关键矿产战略提到了哪些矿种?","expected_sources":["https://example.com/au-critical-minerals"],"expected_answer":"提到了锂、镍、稀土等关键矿产。"}
+{"question":"澳洲关键矿产政策关注哪些供应链问题?","expected_sources":["https://example.com/au-critical-minerals"],"expected_answer":"关注供应链安全、下游加工、出口市场多元化和稳定供应协议。"}
+{"question":"澳洲政策对项目融资有什么支持?","expected_sources":["https://example.com/au-critical-minerals"],"expected_answer":"政策重点包括项目融资支持。"}
+{"question":"澳洲关键矿产战略是否涉及环境审批?","expected_sources":["https://example.com/au-critical-minerals"],"expected_answer":"涉及环境审批协调。"}
+{"question":"LME 铜价最近走势如何?","expected_sources":["https://example.com/lme-copper"],"expected_answer":"过去一周 LME 铜价上涨。"}
+{"question":"铜价上涨受到哪些因素影响?","expected_sources":["https://example.com/lme-copper"],"expected_answer":"市场关注矿山供应扰动、美元走势以及中国需求恢复。"}
+{"question":"LME 哪些金属价格波动加大?","expected_sources":["https://example.com/lme-copper"],"expected_answer":"铜、锌、镍价格波动加大。"}
+{"question":"交易员关注哪些价格指标?","expected_sources":["https://example.com/lme-copper"],"expected_answer":"交易员继续观察库存变化。"}
+{"question":"中国需求对铜价有什么影响?","expected_sources":["https://example.com/lme-copper"],"expected_answer":"中国需求恢复是铜价上涨的关注因素之一。"}
+{"question":"哪家公司相关事件影响 Pilbara 锂矿产能?","expected_sources":["https://example.com/lithium-mine"],"expected_answer":"一家澳洲矿业公司宣布扩大 Pilbara 地区锂矿产能。"}
+{"question":"Pilbara 锂矿扩产目标是什么?","expected_sources":["https://example.com/lithium-mine"],"expected_answer":"目标是提升精矿产量并签署长期承购协议。"}
+{"question":"Pilbara 锂矿项目的核心风险是什么?","expected_sources":["https://example.com/lithium-mine"],"expected_answer":"政策支持和价格走势是项目风险的核心变量。"}
+{"question":"澳洲锂矿扩产和政策有什么关系?","expected_sources":["https://example.com/lithium-mine","https://example.com/au-critical-minerals"],"expected_answer":"政策支持会影响澳洲锂矿项目风险和供应链发展。"}
+{"question":"锂相关资料里有哪些出口或市场变化?","expected_sources":["https://example.com/au-critical-minerals"],"expected_answer":"澳洲强调出口市场多元化。"}
+{"question":"过去一周哪些行情和矿业政策值得关注?","expected_sources":["https://example.com/lme-copper","https://example.com/au-critical-minerals"],"expected_answer":"LME 铜价上涨，同时澳洲关键矿产战略关注供应链安全。"}
+{"question":"镍在这些资料中出现在哪些上下文?","expected_sources":["https://example.com/au-critical-minerals","https://example.com/lme-copper"],"expected_answer":"镍既出现在澳洲关键矿产战略，也出现在 LME 价格波动范围。"}
+{"question":"稀土政策资料的主要方向是什么?","expected_sources":["https://example.com/au-critical-minerals"],"expected_answer":"稀土被纳入关键矿产供应链安全和出口市场多元化方向。"}
+{"question":"矿山供应扰动影响哪个行情?","expected_sources":["https://example.com/lme-copper"],"expected_answer":"矿山供应扰动影响 LME 铜价。"}
+{"question":"承购协议和哪个地区的矿业项目相关?","expected_sources":["https://example.com/lithium-mine"],"expected_answer":"承购协议和 Pilbara 地区锂矿项目相关。"}
